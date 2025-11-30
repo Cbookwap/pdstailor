@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "502469707010",
+    "project_id": "pdstailor-11f64",
+    "storage_bucket": "pdstailor-11f64.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:502469707010:android:a9bb05145449af8023ee1b",
+        "android_client_info": {
+          "package_name": "com.tailorassistant.tailor_assistant"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6nVcp0Tv1NuWQZUFSiAmUr46dgfOqqgQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
